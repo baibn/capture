@@ -1,4 +1,3 @@
-# save as: android_capture.py
 """
 mitmproxy 脚本 - Android/iOS HTTPS 流量捕获工具 v2.0
 优化点：唯一ID、内存安全、WebSocket、热重载、请求重放
